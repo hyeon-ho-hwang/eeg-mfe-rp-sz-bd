@@ -2,9 +2,9 @@
 
 Research implementation of selected methods from the following article.
 
-> **Hwang, H.-H.**, Choi, K.-M., Kim, S., & Lee, S.-H. (2025). Machine learning-based differentiation of schizophrenia and bipolar disorder using multiscale fuzzy entropy and relative power from resting-state EEG. *Translational Psychiatry*, 15, 144. [https://doi.org/10.1038/s41398-025-03354-y](https://doi.org/10.1038/s41398-025-03354-y)
+> **Hwang, H.-H.**, Choi, K.-M., Kim, S., & Lee, S.-H. (2025). Machine learning-based differentiation of schizophrenia and bipolar disorder using multiscale fuzzy entropy and relative power from resting-state EEG. *Translational Psychiatry*, 15(1), 144. [https://doi.org/10.1038/s41398-025-03354-y](https://doi.org/10.1038/s41398-025-03354-y)
 
-*(For the preceding multiscale sample entropy study across schizophrenia and bipolar disorder subtypes, see Hwang, H.-H., et al., 2024, Progress in Neuropsychopharmacology & Biological Psychiatry, 134, 111048, [https://doi.org/10.1016/j.pnpbp.2024.111048](https://doi.org/10.1016/j.pnpbp.2024.111048).)*
+*(For the preceding multiscale sample entropy study across schizophrenia and bipolar disorder subtypes, see Hwang, H.-H., et al., 2024, Progress in Neuro-Psychopharmacology and Biological Psychiatry, 134, 111048, [https://doi.org/10.1016/j.pnpbp.2024.111048](https://doi.org/10.1016/j.pnpbp.2024.111048).)*
 
 ## Scope and data handling
 
@@ -73,6 +73,7 @@ The original `run_loocv_fisher_svm` returns the exploratory incremental sweep an
   journal = {Translational Psychiatry},
   year    = {2025},
   volume  = {15},
+  number  = {1},
   pages   = {144},
   doi     = {10.1038/s41398-025-03354-y}
 }
