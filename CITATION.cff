@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the associated publication when referencing this software."
+title: "Multiscale Fuzzy Entropy, Relative Power, and LOOCV Sigmoid-SVM for Differentiating Schizophrenia and Bipolar Disorder"
+type: software
+authors:
+  - family-names: Hwang
+    given-names: Hyeon-Ho
+license: MIT
+preferred-citation:
+  type: article
+  title: "Machine learning-based differentiation of schizophrenia and bipolar disorder using multiscale fuzzy entropy and relative power from resting-state EEG"
+  authors:
+    - family-names: Hwang
+      given-names: Hyeon-Ho
+    - family-names: Choi
+      given-names: Kang-Min
+    - family-names: Kim
+      given-names: Sungkean
+    - family-names: Lee
+      given-names: Seung-Hwan
+  journal: "Translational Psychiatry"
+  year: 2025
+  volume: 15
+  start: "144"
+  doi: "10.1038/s41398-025-03354-y"
