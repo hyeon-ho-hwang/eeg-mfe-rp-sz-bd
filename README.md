@@ -57,7 +57,7 @@ python python/loocv_fisher_svm.py --input ../private/features.xlsx --max-feature
 
 The default `run_nested_loocv` selects subset size separately inside each leave-one-out training partition using up to three stratified inner folds. Scaling and Fisher ranking are refitted in each training fold. Accuracy determines subset size, then balanced accuracy, then the smaller subset. The sigmoid SVM uses balanced weights and C = 1. The example reports the median selected size. At least three participants per class are required.
 
-The original `run_loocv_fisher_svm` returns the exploratory incremental sweep and highest-scoring subset for exploratory comparison. That maximum reuses evaluation outcomes for selection and can be optimistic. The nested estimate need not match the paper. Neither method establishes external clinical validity.
+The optional `run_loocv_fisher_svm` function evaluates progressively larger feature subsets and returns the results and the highest-scoring subset. That maximum reuses evaluation outcomes for selection and can be optimistic. The nested estimate need not match the paper. Neither method establishes external clinical validity.
 
 ## Methodological Attribution
 

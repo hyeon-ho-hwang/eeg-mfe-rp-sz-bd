@@ -68,7 +68,10 @@ def run_loocv_fisher_svm(
     C: float = 1.0,
     kernel: str = "sigmoid",
 ) -> Tuple[List[SubsetResult], SubsetResult]:
-    """Exploratory published sweep. Its selected maximum is optimistic."""
+    """Exploratory sweep across subset sizes.
+
+    Selecting the maximum on the same LOOCV predictions can overestimate performance.
+    """
     X = np.asarray(X, dtype=float)
     y = np.asarray(y)
     if y.ndim != 1 or not np.isin(y, [0, 1]).all():
